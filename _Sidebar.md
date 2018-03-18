@@ -1,1 +1,0 @@
-Enjoy our custom sidebar n00bs
